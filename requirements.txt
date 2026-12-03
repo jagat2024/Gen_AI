@@ -1,0 +1,16 @@
+
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+langchain-openai
+python-dotenv
+langgraph
+langchain-openai
+faiss-cpu
+tiktoken
+fastapi
+uvicorn
+requests
+langchain_huggingface
